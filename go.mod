@@ -24,7 +24,7 @@ require (
 	github.com/mitchellh/mapstructure v1.5.0
 	github.com/stretchr/testify v1.11.1
 	github.com/zclconf/go-cty v1.16.3
-	golang.org/x/sys v0.39.0
+	golang.org/x/sys v0.43.0 // BISECT 39 [43] 45
 )
 
 require (
